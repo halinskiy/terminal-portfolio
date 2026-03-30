@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "halinskiy-portfolio"
+version = "1.0.0"
+description = "Terminal portfolio — halinskiy"
+requires-python = ">=3.11"
+dependencies = ["textual>=0.47"]
+
+[project.scripts]
+portfolio = "portfolio.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["portfolio*"]
+
+[tool.setuptools.package-data]
+portfolio = ["*.tcss"]

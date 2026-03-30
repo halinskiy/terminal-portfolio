@@ -1,0 +1,80 @@
+/* ── screen ──────────────────────────────────────────────────────────── */
+
+Screen {
+    background: #0d0d0d;
+    color: #cbd5e1;
+}
+
+/* ── header ──────────────────────────────────────────────────────────── */
+
+PortfolioHeader {
+    background: #111111;
+    color: #e2e8f0;
+    height: 1;
+    dock: top;
+    padding: 0 1;
+    border-bottom: tall #1e1e1e;
+}
+
+/* ── tabs ────────────────────────────────────────────────────────────── */
+
+Tabs {
+    background: #0f0f0f;
+    border-bottom: tall #1e1e1e;
+    padding: 0 1;
+}
+
+Tab {
+    background: #0f0f0f;
+    color: #4a5568;
+    padding: 1 3;
+}
+
+Tab:hover {
+    background: #161616;
+    color: #94a3b8;
+}
+
+Tab.-active {
+    background: #0f0f0f;
+    color: #7c3aed;
+    text-style: bold;
+}
+
+/* ── content ─────────────────────────────────────────────────────────── */
+
+TabbedContent {
+    background: #0d0d0d;
+}
+
+TabPane {
+    background: #0d0d0d;
+    padding: 0;
+}
+
+VerticalScroll {
+    background: #0d0d0d;
+    padding: 1 0;
+}
+
+.project-card {
+    margin: 0 2 1 2;
+}
+
+/* ── footer ──────────────────────────────────────────────────────────── */
+
+Footer {
+    background: #111111;
+    color: #4a5568;
+    border-top: tall #1e1e1e;
+}
+
+FooterKey {
+    background: #111111;
+    color: #4a5568;
+}
+
+FooterKey .footer-key--key {
+    background: #1e1e1e;
+    color: #7c3aed;
+}
